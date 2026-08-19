@@ -307,14 +307,6 @@ while (true) {
 
 > Sharing a localhost demo with a friend? Use [tinyfi.sh](https://tinyfi.sh/) — free and dead simple.
 
-## Star History
-
-<p align="center">
-  <a href="https://www.star-history.com/#tinyfish-io/tinyfish-cookbook&type=date">
-    <img src="https://api.star-history.com/svg?repos=tinyfish-io/tinyfish-cookbook&type=date&legend=top-left" alt="Star History Chart">
-  </a>
-</p>
-
 ## Contributors
 
 <a href="https://github.com/tinyfish-io/tinyfish-cookbook/graphs/contributors">
